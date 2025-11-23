@@ -1,0 +1,5 @@
+service: frontend-api
+organization: omnisphere-inc
+version: 1.0.0
+dependencies:
+  - auth-service
